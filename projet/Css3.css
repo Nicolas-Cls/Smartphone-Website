@@ -1,0 +1,134 @@
+
+
+header{
+	background-image: url(Header.jpg);
+	background-size: cover;
+	Background-position: center center;
+	height: 150px;
+    width: 100%;	
+}
+
+div.titre{
+	display:flex;
+	justify-content: center;
+	color: white;
+	align-items: center ;
+	font-family:"Verdana";
+	
+}
+
+footer{ 
+	background-image: url(Header.jpg);
+	color: white;
+	height: 75px;
+	text-align: center;
+	width: 100%
+}
+
+div.menu{
+	float: left;
+	max-width: 300px;
+	font-size: 16px;
+	font-family: "calibri";
+	display: inline-block;
+    margin-right: 20px;
+    padding-right: 10px;
+    border-right: 1px solid black;
+	height: 2050px;
+	background-image: url(Fond3.png);
+}
+
+div.contenu{
+	margin-left: 190px;
+	height: 2000px;
+	color: black;
+	margin-bottom: 20px;
+	
+	
+
+}
+p{
+	font-family:"calibri";
+	font-size: 24px;
+	margin-left: 10px
+}
+
+h2{
+	color: darkblue;
+	text-align: center;
+	font-size: 32px;
+	font-family: "calibri";
+}
+h4{
+	text-align: center;
+	font-size: 16px;
+	font-family: "calibri";
+}
+div.bordure{
+	border-style: solid;
+	border-width: 2px;
+	border-color: black;
+	border-radius: 5px;
+	margin-right: 160px;
+}
+
+div.marge{
+	margin-top: 50px;
+	margin-bottom: 80px;
+	margin-right: 100px;
+	margin-left: 110px;
+}
+
+div.padding{
+	padding-top: 50px;
+	padding-bottom: 160px;
+	padding-right: 60px;
+	padding-left: 60px;
+}
+div.produit {
+	margin: 20px;
+	padding: 20px;
+	border: 1px solid black;
+	float: left;
+	width: 300px;
+	text-align: center;
+}
+div.produit img {
+	width: 275px;
+	height: 275px;
+	object-fit: cover;
+	margin-bottom: 10px;
+}
+
+h1{
+	font-family: "Elephant";
+	font-size: 44px;
+}
+
+form input [type="text"], form input[type="radio"], form input [type="submit"], form input [type="checkbox"], form input [type="number"]{
+	font-family:"calibri";
+	text-align: center;
+	font-size: 24px;
+}
+
+form textarea{
+	font-family:"calibri";
+	font-size: 16px;
+	height: 150px;
+	width: 500px;
+}
+	
+form {
+	font-family:"calibri";
+	text-align: center ;
+	font-size: 24px;
+}
+
+h3 {
+	font-family:"calibri";
+	text-align: center ;
+	font-size: 28px;
+}
+
+
+	
